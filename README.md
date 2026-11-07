@@ -332,7 +332,7 @@ Git · GitHub · Docker · Maven · Postman · VS Code · Eclipse · Visual Stud
 <a href="https://github.com/letscodeadii">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/adityaxsingh/">
+<a href="https://www.linkedin.com/in/letsconnectadii/">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://aditya-singh-portfolio-omega.vercel.app/">
