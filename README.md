@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Aditya Singh
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aditya%20Singh&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Java%20Developer%20%7C%20Spring%20Boot%20%7C%20React%20%7C%20Full%20Stack&descAlignY=55&descSize=16"/>
